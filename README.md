@@ -4,14 +4,14 @@
   <p><b>Dein Begleiter für League of Legends und Valorant</b></p>
   <p>Champion- und Agentenauswahl, Live-Infos im Spiel und eine ehrliche Analyse nach jedem Match – alles in einer kleinen App, die im Hintergrund läuft.</p>
   <p>
-    <a href="https://github.com/Seelxchs/VisionTracker/releases/latest"><img src="https://img.shields.io/badge/Download-Neueste%20Version-2ea043?style=for-the-badge" alt="Download"></a>
+    <a href="https://github.com/Seelxchs/VisionTracker/releases/latest"><img src="ADRESSE-DOWNLOAD" alt="Download" height="28"></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge" alt="Windows">
     <img src="https://img.shields.io/badge/Vanguard-sicher-blue?style=for-the-badge" alt="Vanguard-sicher">
   </p>
   <p><a href="https://github.com/Seelxchs/VisionTracker/releases/latest"><b>⬇️ Neueste Version herunterladen</b></a></p>
   <br>
   <p><b>🧪 Werde Beta-Tester und erhalte lebenslang Premium!</b><br>Schreib mir auf Discord:</p>
-  <img src="https://img.shields.io/badge/💬%20Discord-seelxchs-5865F2?style=for-the-badge" alt="Discord">
+  <img src="ADRESSE-DISCORD" alt="Discord" height="28">
 </div>
 
 ---
