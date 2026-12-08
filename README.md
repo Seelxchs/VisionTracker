@@ -30,7 +30,7 @@ Champion- und Agentenauswahl, Live-Infos im Spiel und eine ehrliche Analyse nach
 ### Startseite
 Rang, letzte Spiele und Form auf einen Blick. Von hier aus geht es zur Championauswahl, zum Live-Coach und zur Analyse.
 
-![League Startseite](docs/screenshots/league-home.png)
+<img width="2800" height="1800" alt="league-home" src="https://github.com/user-attachments/assets/0928b6dc-671d-4311-a534-9087a688de80" />
 
 ### Championauswahl
 - **Ban-Vorschläge**: Konter für deinen Champion und aktuell starke Picks
@@ -38,7 +38,7 @@ Rang, letzte Spiele und Form auf einen Blick. Von hier aus geht es zur Championa
 - **Spieler-Tags** für Mit- und Gegenspieler: One-Trick, Siegesserie, neu auf dem Champion, Off-Role und mehr
 - **Timer** synchron zum League-Client
 
-![Championauswahl](docs/screenshots/league-champselect.png)
+<img width="2800" height="2000" alt="league-champselect" src="https://github.com/user-attachments/assets/c7867b6f-f1c4-41ce-80a1-1d343fbbda5b" />
 
 ### Live-Coach im Spiel
 - **CS- und Gold-Verlauf live**: du gegen den Sollwert für deine Rolle und gegen deinen Lane-Gegner
@@ -46,7 +46,7 @@ Rang, letzte Spiele und Form auf einen Blick. Von hier aus geht es zur Championa
 - **Objective-Timer** für Drachen, Leerenlarven, Herold, Baron und Inhibitoren
 - **ARAM & ARAM: Mayhem** mit eigenen Builds und Augment-Bewertungen
 
-![Live-Coach](docs/screenshots/league-live.png)
+<img width="2800" height="1800" alt="league-live" src="https://github.com/user-attachments/assets/0fc40754-eaba-46f9-9d41-3df6adb26072" />
 
 ### Analyse nach dem Spiel
 - **Gesamtnote von S bis D** mit Stärken und Schwächen
@@ -54,7 +54,7 @@ Rang, letzte Spiele und Form auf einen Blick. Von hier aus geht es zur Championa
 - Schaden, Sicht, Objectives, Items und Runen im Detail
 - Konkrete **Tipps** fürs nächste Spiel – auch für ältere Spiele
 
-![Analyse nach dem Spiel](docs/screenshots/league-postgame.png)
+<img width="2800" height="2740" alt="league-postgame" src="https://github.com/user-attachments/assets/1862ac1e-fd3a-4b81-aca8-6b2eb82723b6" />
 
 ---
 
@@ -63,29 +63,29 @@ Rang, letzte Spiele und Form auf einen Blick. Von hier aus geht es zur Championa
 ### Übersicht
 Rang, Form und deine wichtigsten Werte: K/D, Headshot-Quote, ACS, ADR und KAST.
 
-![Valorant Übersicht](docs/screenshots/valorant-overview.png)
+<img width="2800" height="1800" alt="valorant-overview" src="https://github.com/user-attachments/assets/97a557c1-58a7-4fcd-8436-1bb4c3cd7893" />
 
 ### Matches
 Alle letzten Matches mit Map, Agent, Ergebnis und Leistung.
 
-![Valorant Matches](docs/screenshots/valorant-matches.png)
+<img width="2800" height="1800" alt="valorant-matches" src="https://github.com/user-attachments/assets/69c14d88-b315-45de-9ce8-733c158ad347" />
 
 ### Match im Detail
 Jedes Match aufgeschlüsselt: Übersicht, Runden, Teams und Duelle – inklusive MVP, First Kills, Clutches und Wirtschaft.
 
-![Valorant Match](docs/screenshots/valorant-match.png)
+<img width="2800" height="1800" alt="valorant-match" src="https://github.com/user-attachments/assets/45d679c9-bffa-4555-b026-41451d6ce78a" />
 
-![Valorant Teams](docs/screenshots/valorant-teams.png)
+<img width="2800" height="1800" alt="valorant-teams" src="https://github.com/user-attachments/assets/1e5fdda9-1997-44ee-a09f-6f6f5b470a43" />
 
 ### Agenten
 Deine Statistiken pro Agent: Spiele, Siegquote, K/D und mehr.
 
-![Valorant Agenten](docs/screenshots/valorant-agents.png)
+<img width="2800" height="1800" alt="valorant-agents" src="https://github.com/user-attachments/assets/b5886403-6e9e-4d3f-a547-59496466dcde" />
 
 ### Shop
 Dein täglicher Shop auf einen Blick, ohne erst ins Spiel zu müssen.
 
-![Valorant Shop](docs/screenshots/valorant-shop.png)
+<img width="2800" height="1800" alt="valorant-shop" src="https://github.com/user-attachments/assets/a4d27edf-4cb1-45ba-bc25-a8b2edd6fe72" />
 
 ### Außerdem
 - **Live-Tracker** in Agentenauswahl und Match: Ränge, Party-Erkennung und Smurf-Hinweis (nur in Gewertet)
