@@ -2,6 +2,9 @@
 
 # VisionTracker
 
+<img width="1254" height="1254" alt="72b8c421-cec6-4b3d-8fcb-57006aa2d653" src="https://github.com/user-attachments/assets/8f8eb1c2-4aa6-4900-82c9-ab3602dd06ee" />
+
+
 **Dein Begleiter für League of Legends und Valorant**
 
 Champion- und Agentenauswahl, Live-Infos im Spiel und eine ehrliche Analyse nach jedem Match – alles in einer kleinen App, die im Hintergrund läuft.
