@@ -11,7 +11,7 @@
   <p><a href="https://github.com/Seelxchs/VisionTracker/releases/latest"><b>⬇️ Neueste Version herunterladen</b></a></p>
   <br>
   <p><b>🧪 Werde Beta-Tester und erhalte lebenslang Premium!</b><br>Schreib mir auf Discord:</p>
-  <img src="https://github.com/user-attachments/assets/15fe70cc-12b1-41b8-bd68-6efbc1bd3a13" alt="Discord" height="28">
+  <a href="https://discord.com/users/866405170890932244"><img src="https://github.com/user-attachments/assets/15fe70cc-12b1-41b8-bd68-6efbc1bd3a13" alt="Discord" height="28"></a>
 </div>
 
 ---
