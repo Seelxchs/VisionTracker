@@ -2,8 +2,8 @@
   <img src="https://github.com/user-attachments/assets/8f8eb1c2-4aa6-4900-82c9-ab3602dd06ee" alt="VisionTracker Logo" width="120">
   <h1>VisionTracker</h1>
   <p><b>Dein Begleiter für League of Legends und Valorant</b></p>
-  <p><b>Werde Beta Tester und erhalte lebenslang Premium. Schreib mir auf Discord</b></p>
-  <p><b>Discord: seelxchs</b></p>
+<p><b>🧪 Werde Beta-Tester und erhalte lebenslang Premium!</b></p>
+<img src="https://img.shields.io/badge/Discord-seelxchs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: seelxchs">
   <p>Champion- und Agentenauswahl, Live-Infos im Spiel und eine ehrliche Analyse nach jedem Match – alles in einer kleinen App, die im Hintergrund läuft.</p>
   <a href="https://github.com/Seelxchs/VisionTracker/releases/latest"><img src="https://img.shields.io/github/v/release/Seelxchs/VisionTracker?label=Download&style=for-the-badge&color=2ea043" alt="Download"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows" alt="Windows">
