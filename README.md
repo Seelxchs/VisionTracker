@@ -1,9 +1,7 @@
 <div align="center">
+<img src="https://github.com/user-attachments/assets/8f8eb1c2-4aa6-4900-82c9-ab3602dd06ee" alt="VisionTracker Logo" width="140">
 
 # VisionTracker
-
-<img width="600" height="600" alt="72b8c421-cec6-4b3d-8fcb-57006aa2d653" src="https://github.com/user-attachments/assets/8f8eb1c2-4aa6-4900-82c9-ab3602dd06ee" />
-
 
 **Dein Begleiter für League of Legends und Valorant**
 
